@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="keywords" content="мастерская000, мотоциклы, мойка, шинка000">
+    <meta name="description" content="мастерская с алкахой000">
+    <title>Запись на мойку000</title>
+    <link rel="stylesheet" href="outlines.css">
+  </head>
+  <h1 align="center">Услуги для вашего мотоцикла</h1>
+  <body>
+    <header>
+       <p>Оформите заявку на услуги мойки и ремонта мотоцикла прямо на сайте. Мы предлагаем широкий спектр услуг для поддержания вашего мотоцикла в идеальном состоянии.</p>
+      <img src="https://static.tildacdn.com/tild3363-3463-4263-a330-363030346166/IMG_20210527_165421.jpg" align="top"
+    height="150" width=470" vspace="50"
+    hspace="50">
+    </header>
+    <main>
+    <h1 align="center">Наши услуги</h1>
+    <p align="center">Ознакомьтесь с перечнем услуг мойки и ремонта мотоциклов с фотографиями и описаниями.</p>
+     <h1 align="center">Мойка мотоцикла</h1>
+      <img src="https://static.tildacdn.com/tild6339-6538-4139-a330-363361666565/photo-1723382120852-.jpg" align="top"
+    height="250" width=400" vspace="50"
+    hspace="50">
+      <p align="center">Профессиональная мойка мотоцикла с использованием специализированных средств для очистки и защиты поверхности.
+</p>
+    <h1 align="center">Диагностика неисправностей</h1>
+    <img src="https://static.tildacdn.com/tild6438-3234-4236-a635-346139353236/photo-1762604462465-.jpg" align="top"
+    height="250" width=400" vspace="50"
+    hspace="50">
+    <p align="center">Полная диагностика мотоцикла для выявления возможных неисправностей и проблем.</p>
+    <h1 align="center">Ремонт двигателя</h1>
+    <img src="https://static.tildacdn.com/tild3634-6238-4630-a539-303937656637/photo-1596466588448-.jpg" align="top"
+    height="250" width=350" vspace="50"
+    hspace="50">
+    <p align="center">Профессиональный ремонт двигателя мотоцикла с использованием оригинальных запчастей и технологий.</p>
+     <h1 align="center">Как оформить заявку</h1>
+    <p align="center">Пошаговая инструкция по оформлению заявки на услуги. Выберите дату и время, чтобы мы могли наилучшим образом удовлетворить ваши потребности.</p>
+<ul class="advantages-list">
+        <h1>Выбор услуги</h1>
+        <li>Выберите тип услуги: мойка мотоцикла или ремонт.</li>
+        <h1>Выбор даты и времени</h1>
+        <li>Укажите удобную дату и время для выполнения услуги.</li>
+        <h1>Заполнение контактных данных</h1>
+        <li>Введите ваши контактные данные для связи.</li>
+      </ul>
+
+     <h1 align="center">Наша компания специализируется на предоставлении высококачественных услуг по мойке и ремонту мотоциклов. Мы ценим профессионализм и индивидуальный подход к каждому клиенту. Наша команда состоит из опытных специалистов, готовых помочь вам с любыми вопросами, связанными с уходом за вашим мотоциклом.</h1>
+     
+     <h1>График работы</h1>
+   
+    <p align="center">Время работы и часы, в которые можно записаться на предлагаемые услуги, доступны для вашего удобства</p>
+    <ul class="advantages-list">
+        <li>Приём клиентов и выполнение заказов
+9:00 – 13:00</li>
+        <li>Перерыв
+13:00 – 14:00</li>
+        <li>Продолжение приёма клиентов и выполнение заказов
+14:00 – 18:00</li>
+        <li>Приём клиентов по предварительной записи
+18:00 – 21:00</li>
+      </ul>
+    </main>
+   
+    <h1 align="center">Форма заявки</h1>
+    <form id="applicationForm" action="/submit-application" method="POST">
+  <h2>Оставьте заявку на запись</h2>
+
+  <div class="form-group">
+    <label for="fullName">ФИО *</label>
+    <input
+      type="text"
+      id="fullName"
+      name="full_name"
+      required
+      placeholder="Введите ваши фамилию, имя и отчество"
+      maxlength="100"
+    >
+  </div>
+
+  <div class="form-group">
+    <label for="email">Электронная почта *</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      required
+      placeholder="example@domain.com"
+      maxlength="255"
+    >
+  </div>
+
+  <div class="form-group">
+    <label for="comment">Комментарий</label>
+    <textarea
+      id="comment"
+      name="comment"
+      rows="5"
+      placeholder="Опишите детали вашей заявки или задайте вопросы..."
+      maxlength="1000"
+    ></textarea>
+  </div>
+
+  <button type="submit" class="submit-button">Отправить заявку</button>
+  </p>
+</form>
+
+<style>
+  #applicationForm {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+
+  input:focus,
+  textarea:focus {
+    border-color:
+       <A HREF=masterskaia000.html"><button type="sumbit" class="btn">На главную</button>
+       </body>
